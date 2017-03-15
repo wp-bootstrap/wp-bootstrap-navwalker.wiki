@@ -1,0 +1,1 @@
+To set a disabled link simply set the Title Attribute to disabled and the class will do the rest.
