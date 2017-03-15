@@ -1,0 +1,1 @@
+To add an icon to your link simple place the Glyphicon class name in the links Title Attribute field and the class will do the rest. IE glyphicon-bullhorn
